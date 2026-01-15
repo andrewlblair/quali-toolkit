@@ -101,6 +101,3 @@ for af in filenames:
     gc.collect()
     torch.cuda.empty_cache()
     del diarize_model
-    
-
-
